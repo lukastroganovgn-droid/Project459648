@@ -26,4 +26,15 @@ pytest
 
 ## Автор
 
-Kodland
+sdfsdfdsfd
+
+## ghjiyguyg
+
+oifjifdjuidhjuhfy8idhg
+
+# git branch
+# git checkout -b feature
+# внести изменения в этот файл
+# git add .
+# git commit -m "fix"
+# git push origin feature
